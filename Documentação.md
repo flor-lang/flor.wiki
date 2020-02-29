@@ -10,8 +10,9 @@
 - [Manual]()
   - [Tipos Básicos]()
   - [Variáveis]()
+  - [Controle de Fluxo]()
   - [Funções]()
-  - [Classes]()
+  - [Objetos e Classes]()
   - [Interfaces]()
 
 - [Exemplos]()

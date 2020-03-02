@@ -39,3 +39,17 @@ lista = [1, 2, 3, 4, 5]
 primeiro = lista[0]       // primeiro: 1
 ```
 > Obs: Veremos listas mais a frente
+
+Mais exemplos:
+```flor
+texto = "Olá!"
+numero = 10
+booleano = verdadeiro ou falso
+o_nada = nulo
+lista = [1, 2, 3, 4, 5]
+dicionario = { "DEZ": 10, "ONZE": 11 }
+aritmetica = (5 + 10) * 2
+duplicar_f = (x) := x * 2
+dois_duplicado = duplicar_f(x: 2)
+```
+> Obs: Não se preocupe em entender tudo agora, todos esses casos serão abordados mais adiante.

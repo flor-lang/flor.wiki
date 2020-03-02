@@ -6,7 +6,7 @@ _**Vamos por partes :)**_
 - [Documentação](https://github.com/MarioMatheus/this-is-not-portugol/wiki/Documenta%C3%A7%C3%A3o)
   - [Flor em 5 minutos]()
   - [Tutoriais]()
-  - [Manual]()
+  - [Manual](https://github.com/MarioMatheus/this-is-not-portugol/wiki/Manual)
   - [Exemplos]()
 
 - [Bibliotecas]()

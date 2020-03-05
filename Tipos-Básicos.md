@@ -40,7 +40,7 @@ texto_de_duas_linhas = "Este dado é do\ntipo texto!"
 
 #### Operações com texto
 
-_Concatenação:_
+**_Concatenação:_**
 Uma operação interessante que podemos fazer com dados do tipo texto é juntar múltiplos textos em um só, e isso nós fazemos utilizando o operador de soma (+), isso mesmo, ao somar dois texto, eles se juntam :)
 
 ```flor
@@ -79,7 +79,7 @@ Números tem grande usabilidade nos programas que criamos, dificilmente encontra
 
 #### Operações com numero
 
-_Soma e Subtração:_
+**_Soma e Subtração:_**
 Para somarmos dois ou mais números, basta adicionar o operador de soma(+) entre os números que deseja somar, o mesmo vale para operações de subtração, só basta usar o operador de subtração(-).
 
 ```flor
@@ -101,7 +101,9 @@ No exemplo acima, na segunda linha, usamos uma variável para realizar uma soma.
 
 Uma coisa importante a se notar, é que usamos a variável dos dois lados da atribuição. O que acontece nesse caso é que a expressão à esquerda é calculada antes da atribuição ocorrer e só depois de ter o resultado calculado é atribuído a variável. Como a variável _soma_ possui um valor anterior, esse valor é operado na soma com _5_ e o resultado é jogado de novo na variável _soma_, caso a variável não tivesse valor anterior, ocorreria um [erro de compilação]().
 
-_Multiplicação e Divisão:_
+<br/>
+
+**_Multiplicação e Divisão:_**
 A multiplicação e a divisão funciona de maneira muito semelhante a soma e subtração. O operador a ser usado para multiplicar valores é o operador (*) e para divisão, o operador (/).
 
 ```flor
@@ -128,7 +130,9 @@ expressao_numerica = 10 + 2 * 5             // 10 + 2 * 5 => 10 + (2 * 5 = 10) =
 expressao_numerica = (10 + 2) * 5           // (10 + 2) * 5 => 10 + 2 = 12 * 5 = 60
 ```
 
-_Resto:_
+<br/>
+
+**_Resto:_**
 Aqui temos mais um operador, o operador de resto(%) é usado também de forma semelhante aos outros e possui uma função diferente. A operação resultante da operação de resto retorna um número inteiro que corresponde ao resto da divisão dos dois operandos. Vejamos um exemplo:
 
 ```flor

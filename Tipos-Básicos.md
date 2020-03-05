@@ -60,3 +60,41 @@ mensagem = "O resultado da soma foi " + resultado
 ```
 
 Aqui temos o número 10 sendo atribuído na variável _resultado_, em seguida um texto é declarado com a concatenação de "O resultado da soma foi " com o número contido em _resultado_, este número então é convertido para texto e concatenado com o texto a esquerda formando: _"O resultado da soma foi 20"_.
+
+
+### Numero 
+> _number_
+Outro tipo básico da linguagem flor é o tipo _numero_, este aceita números inteiros e decimais permitindo a realização das mais diversas operações matemáticas.
+
+```flor
+numero_inteiro = 10
+numero_inteiro_negativo = -2
+numero_decimal = 0.5
+numero_decimal_negativo = -0.005
+```
+
+Números tem grande usabilidade nos programas que criamos, dificilmente encontramos um programa que não faça cálculos, e para fazer isso com os números que declaramos podemos usar alguns operadores.
+
+<br />
+
+#### Operações com numero
+
+_Soma e Subtração:_
+Para somarmos dois ou mais números, basta adicionar o operador de soma(+) entre os números que deseja somar, o mesmo vale para operações de subtração, só basta usar o operador de subtração(-).
+
+```flor
+soma = 10 + 5
+subtracao = 5 - 2
+outra_soma = 90 + 5 + 2
+outra_operacao = 60 + 5 - 5 + 12
+```
+
+Fácil não?! Basta escrever as operações que o resultado é calculado e atribuído as respectivas variáveis.
+Podemos também realizar cálculos com as variáveis contanto que estas contenham um número.
+
+```flor
+soma = 10 + 5      // soma: 15
+soma = soma + 5    // soma: 15 + 5 = 20
+```
+
+No exemplo acima, na segunda linha usamos uma variável para realizar um soma, uma coisa importante a se notar, é que usamos a variável dos dois lados da atribuição, o que acontece nesse caso é que o expressão a esquerda é calculada antes da atribuição ocorrer e só depois de ter o resultado calculado é atribuído a variável. Como a variável _soma_ possui um valor anterior, esse valor é operado na soma com _5_ e o resultado é jogado de novo na variável _soma_, caso a variável não tivesse valor anterior, ocorreria um [erro de compilação]().

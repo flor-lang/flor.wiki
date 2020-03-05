@@ -97,4 +97,45 @@ soma = 10 + 5      // soma: 15
 soma = soma + 5    // soma: 15 + 5 = 20
 ```
 
-No exemplo acima, na segunda linha usamos uma variável para realizar um soma, uma coisa importante a se notar, é que usamos a variável dos dois lados da atribuição, o que acontece nesse caso é que o expressão a esquerda é calculada antes da atribuição ocorrer e só depois de ter o resultado calculado é atribuído a variável. Como a variável _soma_ possui um valor anterior, esse valor é operado na soma com _5_ e o resultado é jogado de novo na variável _soma_, caso a variável não tivesse valor anterior, ocorreria um [erro de compilação]().
+No exemplo acima, na segunda linha, usamos uma variável para realizar uma soma.
+
+Uma coisa importante a se notar, é que usamos a variável dos dois lados da atribuição. O que acontece nesse caso é que a expressão à esquerda é calculada antes da atribuição ocorrer e só depois de ter o resultado calculado é atribuído a variável. Como a variável _soma_ possui um valor anterior, esse valor é operado na soma com _5_ e o resultado é jogado de novo na variável _soma_, caso a variável não tivesse valor anterior, ocorreria um [erro de compilação]().
+
+_Multiplicação e Divisão:_
+A multiplicação e a divisão funciona de maneira muito semelhante a soma e subtração. O operador a ser usado para multiplicar valores é o operador (*) e para divisão, o operador (/).
+
+```flor
+multiplicacao = 5 * 2
+divisao_com_multiplicacao = 10 / 2 * 5
+resultado = multiplicacao / divisao_com_multiplicacao
+```
+
+Como exemplificado no exemplo a cima, é muito parecido com somar e subtrair, só muda os operadores.
+
+> **Nota: Expressões Numéricas**
+>
+> A ordem das operações realizadas por essas operações respeita a regra as expressões numéricas na matemática, com multiplicações e divisões operadas primeiramente na ordem da esquerda para direita, seguida de somas e subtrações também na ordem da esquerda para direita.
+
+```flor
+divisao_com_multiplicacao = 10 / 2 * 5    // 10 / 2 * 5 => 10 / 2 = 5 * 5 = 25
+```
+
+> No caso de querermos alterar a prioridade de determinada operação, usamos parênteses de forma semelhante as expressões numéricas na matemática.
+
+```flor
+divisao_com_multiplicacao = 10 / (2 * 5)    // 10 / (2 * 5) => 10 / (2 * 5 = 10) = 10 / 10 = 1
+expressao_numerica = 10 + 2 * 5             // 10 + 2 * 5 => 10 + (2 * 5 = 10) = 10 + 10 = 20
+expressao_numerica = (10 + 2) * 5           // (10 + 2) * 5 => 10 + 2 = 12 * 5 = 60
+```
+
+_Resto:_
+Aqui temos mais um operador, o operador de resto(%) é usado também de forma semelhante aos outros e possui uma função diferente. A operação resultante da operação de resto retorna um número inteiro que corresponde ao resto da divisão dos dois operandos. Vejamos um exemplo:
+
+```flor
+resultado = 12 / 5   // resultado: 2.4
+resto = 12 % 5       // resto: 2
+```
+
+Acima temos uma expressão usando o operador de resto, como dito acima, a operação resulta no resto da divisão dos dois números, no caso, 12 / 5 resulta em 2 com o resto 2, e este resto que é retornado.
+
+> Obs.: Em uma expressão, o operador de módulo(%) possui a mesma prioridade dos operadores de multiplicação(*) e divisão(/).

@@ -143,3 +143,26 @@ resto = 12 % 5       // resto: 2
 Acima temos uma expressão usando o operador de resto, como dito acima, a operação resulta no resto da divisão dos dois números, no caso, 12 / 5 resulta em 2 com o resto 2, e este resto que é retornado.
 
 > Obs.: Em uma expressão, o operador de módulo(%) possui a mesma prioridade dos operadores de multiplicação(*) e divisão(/).
+
+<br/>
+
+**_Exponenciação:_**
+Em flor é permitido fazer operações de exponenciação através do operador de exponenciação (^). O cálculo é feito tomando como base o número a esquerda do operador e com valor a direita como expoente.
+
+```flor
+valor = 2^3       // valor: 8
+valor = 4^(1/2)   // valor: 2
+valor = 2^-1      // valor: 0.5
+valor = 100^0     // valor: 1
+```
+
+> Obs.: Na expressão, a operação de exponencial tem maior precedência que as demais, logo ela é calculada primeiro que todas as outras.
+
+```flor
+valor = 2^3+1    // valor = 9 
+valor = 2^(3+1)  // valor = 16
+```
+
+> Nota: Observe no exemplo acima que a primeira linha realiza o processo de exponenciação primeiramente tomando como expoente o número 3 pois a operação de adição como tem menor prioridade será calculada só depois, logo o cálculo é feito da seguinte forma: 2^3 = 8 + 1 = 9.
+
+> Na segunda operação com o uso dos parênteses, a operação segue esse cálculo: (3+1) = 4 => 2^4 = 16

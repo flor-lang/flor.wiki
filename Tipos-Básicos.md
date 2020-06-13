@@ -5,7 +5,7 @@ Os programas operam com diversos tipos de dados para poder implementar as mais v
 _Veremos agora os tipos básicos de dados que a linguagem Flor opera._
 
 
-### Texto 
+### Texto
 > _String_
 
 Um dos tipos mais importantes _(todos são :P)_, conhecido no mundo inglês da computação como _string_, o tipo _texto_ aceita qualquer letra, palavra, frase ou texto escrito entre aspas duplas ("").
@@ -166,3 +166,14 @@ valor = 2^(3+1)  // valor = 16
 > Nota: Observe no exemplo acima que a primeira linha realiza o processo de exponenciação primeiramente tomando como expoente o número 3 pois a operação de adição como tem menor prioridade será calculada só depois, logo o cálculo é feito da seguinte forma: 2^3 = 8 + 1 = 9.
 
 > Na segunda operação com o uso dos parênteses, a operação segue esse cálculo: (3+1) = 4 => 2^4 = 16
+
+
+### Booleano 
+> _boolean_
+Agora o tipo _booleano_. Variáveis booleanas podem receber dois valores: `verdadeiro` e `falso`, para serem usados em operações de lógica matemática para verificação de condições, como saber se um número é maior que outro, ou se um texto é igual a outro, entre diversas outras possibilidades. O valores booleanos são muito importantes para controlar o fluxo de um programa como determinar, por exemplo, que bloco de código será executado dependendo de uma condição verdadeira ou falsa. Controle de fluxo é abordado na seção [Controle de Fluxo]().
+
+Vejamos como atribuir tipos booleanos:
+```flor
+condicao_verdadeira = verdadeiro
+condicao_falsa = falso
+```

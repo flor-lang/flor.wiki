@@ -64,6 +64,7 @@ Aqui temos o número 10 sendo atribuído na variável _resultado_, em seguida um
 
 ### Numero 
 > _number_
+
 Outro tipo básico da linguagem flor é o tipo _numero_, este aceita números inteiros e decimais permitindo a realização das mais diversas operações matemáticas.
 
 ```flor
@@ -170,10 +171,34 @@ valor = 2^(3+1)  // valor = 16
 
 ### Booleano 
 > _boolean_
-Agora o tipo _booleano_. Variáveis booleanas podem receber dois valores: `verdadeiro` e `falso`, para serem usados em operações de lógica matemática para verificação de condições, como saber se um número é maior que outro, ou se um texto é igual a outro, entre diversas outras possibilidades. O valores booleanos são muito importantes para controlar o fluxo de um programa como determinar, por exemplo, que bloco de código será executado dependendo de uma condição verdadeira ou falsa. Controle de fluxo é abordado na seção [Controle de Fluxo]().
+
+Agora o tipo _booleano_. Variáveis booleanas podem receber dois valores: `verdadeiro` e `falso`. Eles são usados em operações de lógica matemática para verificação de condições, como saber se um número é maior que outro, ou se um texto é igual a outro, entre diversas outras possibilidades. O valores booleanos são muito importantes para controlar o fluxo de um programa como determinar, por exemplo, que bloco de código será executado dependendo de uma condição verdadeira ou falsa. Controle de fluxo é abordado na seção [Controle de Fluxo]().
 
 Vejamos como atribuir tipos booleanos:
 ```flor
 condicao_verdadeira = verdadeiro
 condicao_falsa = falso
 ```
+
+Existem alguns operadores comparadores que retornam booleanos quando são usados entre valores, por exemplo:
+
+```flor
+cinco = 5
+zero = 0
+maior_que = cinco > zero    // Retorna verdadeiro pois 5 é um número maior que 0
+menor_que = cinco < zero    // Retorna falso pois 5 não é maior que 0
+maior_igual = cinco >= zero // Retorna verdadeiro pois 5 é um número maior ou igual a 0
+menor_igual = cinco <= zero // Retorna falso pois 5 não é maior, nem igual que 0
+```
+
+Para testes de igualdades e diferenças, existem dois operadores para cada, um sinal (==|!=) e outro para representar a operação por extenso (igual a|diferente de) para facilitar a legibilidade:
+
+```flor
+hey = "hey"
+listen = "listen"
+igualdade = hey == listen            // Retorna falso pois o texto "hey" é diferente de "listen"
+igualdade = hey igual a listen       // Retorna falso pois o texto "hey" é diferente de "listen"
+diferenca = hey != listen            // Retorna verdadeiro pois o texto "hey" é diferente de "listen"
+diferenca = hey diferente de listen  // Retorna verdadeiro pois o texto "hey" é diferente de "listen"
+```
+> Observe que o operador de igualdade (==) é composto por dois iguais (=) para que a linguagem consiga distinguir quando está sendo feita uma operação de atribuição, que utiliza o operador (=), ou uma comparação de igualdade, no qual se utiliza (==)

@@ -203,4 +203,4 @@ diferenca = hey diferente de listen  // Retorna verdadeiro pois o texto "hey" é
 ```
 > Observe que o operador de igualdade (==) é composto por dois iguais (=) para que a linguagem consiga distinguir quando está sendo feita uma operação de atribuição, que utiliza o operador (=), ou uma comparação de igualdade, no qual se utiliza (==)
 
-Os booleanos ganham muito poder quando utilizados entre operações de [lógica matemática](https://pt.wikipedia.org/wiki/L%C3%B3gica_matem%C3%A1tica) (análise de proposições), mas isso veremos na seção [Controle de Fluxo]() que é abordar mais a frente.
+Os booleanos ganham muito poder quando utilizados entre operações de [lógica matemática](https://pt.wikipedia.org/wiki/L%C3%B3gica_matem%C3%A1tica) (análise de proposições), mas isso veremos na seção [Controle de Fluxo]() que é abordado mais a frente.

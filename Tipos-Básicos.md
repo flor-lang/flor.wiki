@@ -204,3 +204,100 @@ diferenca = hey diferente de listen  // Retorna verdadeiro pois o texto "hey" é
 > Observe que o operador de igualdade (==) é composto por dois iguais (=) para que a linguagem consiga distinguir quando está sendo feita uma operação de atribuição, que utiliza o operador (=), ou uma comparação de igualdade, no qual se utiliza (==)
 
 Os booleanos ganham muito poder quando utilizados entre operações de [lógica matemática](https://pt.wikipedia.org/wiki/L%C3%B3gica_matem%C3%A1tica) (análise de proposições), mas isso veremos na seção [Controle de Fluxo]() que é abordado mais a frente.
+
+### Lista 
+> _list_
+
+As _listas_ representam um conjunto de dados dinâmicos, ou seja, não possui tamanho fixo nem um tipo específico e aão utilizados para agrupar vários dados em uma única sequência de valores. Com as _listas_ também é possível modificar o fluxo de um programa, uma vez que através do métodos de laços, um mesmo bloco de código pode ser executado para cada elemento de uma __lista__. Controle de fluxo é abordado na seção [Controle de Fluxo]().
+
+Vejamos como criar listas:
+```flor
+lista_vazia = []
+lista_com_elemento_unico = [10]
+lista_com_varios_elementos = ["Ana", "Maurício", "Alice"]
+```
+
+> Observe que para criar uma _lista_ utiliza-se colchetes _[]_ para delimitar o começo e o fim da _lista_. Os elementos na lista são separados por vírgulas (_,_).
+
+Para realizar operações em uma _lista_, como adicionar ou remover elementos de _listas_ já criadas, Flor fornece alguns métodos para auxiliar o programador, vejamos alguns desses abaixo.
+
+**_Adicionar elementos:_**
+Para adicionar elementos em uma _lista_, é possível utilizar três métodos principais, o `adicionar`, `adicionar_no_inicio` e o `inserir`.
+
+```flor
+alunos = []
+alunos.adicionar("Ana")                // ["Ana"]
+alunos.adicionar_no_inicio("Alice")    // ["Alice", "Ana"]
+alunos.inserir("Mauricio", 1)          // ["Alice", "Mauricio", "Ana"]
+```
+
+Todos os métodos acima adicionam um elemento a _lista_, suas diferenças são simples: `adicionar` insere um elemento no final da _lista_, `adicionar_no_inicio` insere no começo da lista e por fim, `inserir` adiciona um elemento em uma determina posição da lista.
+
+> Note que `inserir` com a posição especificada '1' adicionou o elemento "Mauricio" na segunda posição da lista. Isso ocorre porque em flor as listas são indexadas a partir da posição 0, logo, o primeiro elemento está na posição 0, o segundo na posição 1 e assim por diante.
+
+**_Acessando os elementos:_**
+Para acessar um determinado elemento de um lista é muito simples, basta especificar a posição do elemento entre colchetes (_[]_) logo após a variável que contém a lista.
+
+```flor
+alunos = ["Alice", "Mauricio", "Ana"]
+alice = alunos[0]
+mauricio = alunos[1]
+ana = alunos[2]
+```
+
+**_Removendo elementos:_**
+Para remover um elemento de uma lista flor fornece quatro métodos, `remover_ultimo_elemento`, `remover_primeiro_elemento`, `remover_elementos` e `remover_elemento`.
+
+```flor
+estados = ["Acre", "Alagoas", "Amapá", "Amazonas", "Bahia", "Ceará"]
+estados.remover_ultimo_elemento()    // ["Acre", "Alagoas", "Amapá", "Amazonas", "Bahia"]
+estados.remover_primeiro_elemento()  // ["Alagoas", "Amapá", "Amazonas", "Bahia"]
+estados.remover_elementos(0, 2)      // ["Amazonas", "Bahia"]
+estados.remover_elemento(1)          // ["Amazonas"]
+```
+
+Os dois primeiros métodos `remover_ultimo_elemento` e `remover_primeiro_elemento` respectivamente, removem o ultimo elemento e o primeiro elemento da lista. O método `remover_elementos` remove uma determinada quantidade de elementos a partir de uma determinada posição, o primeiro argumento do método é a posição inicial para deleção e o segundo argumento é a quantidade que deve ser removida, logo no exemplo acima, são removidos 2 elementos da lista a partir da posição 0. O ultimo método `remover_elemento` remove um único elemento em uma determinada posição.
+
+**_Outros métodos:_**
+A linguagem Flor fornece vários outros métodos para operar uma lista, auxiliando o programador em diversas tarefas. Abaixo pode ser conferido alguns exemplos. Para consultar todos os métodos disponíveis verifique a seção [Biblioteca Padrão]()
+
+```flor
+estados = ["Acre", "Alagoas", "Amapá", "Amazonas", "Bahia", "Ceará"]
+estados.tamanho               // 6
+estados.inverter()            // ["Ceará", "Bahia", "Amazonas", "Amapá", "Alagoas", "Acre"]
+estados.obter_sublista(0, 2)  // ["Ceará", "Bahia"]
+estados.indice("Bahia")       // 1
+```
+
+### Dicionários 
+> _dict_, _Map_
+
+O _dicionario_ assim como a _lista_ é um tipo agrupador de dados, sua principal diferença da lista é que ao invés de adicionar os elementos em uma sequência, o tipo _dicionario_ trabalha com chaves e valores, adicionando o dado inserido associado a uma chave do tipo _texto_ para a sua recuperação. Vejamos um exemplo.
+
+```flor
+dicionario_vazio = {}
+boletim_escolar = { "Ana": 10, "Mauricio": 9, "Alice": 9.5 }
+capitais = { "PA": "Belém", "CE": "Fortaleza", "MG": "Belo Horizonte" }
+```
+
+Um dicionário é construído utilizando as chaves (_{}_) e cada par de chave/valor são separados por vígulas (,). A chave deve ser sempre do tipo _texto_ e com o sinal dois pontos (_:_) é atribuído seu valor.
+
+**_Acessando e adicionando dados:_**
+Para acessar um determinado valor em um _dicionario_, basta especificar sua chave entre colchetes após a variável que contém o dicionário. Da mesma forma, é possível adicionar novos dados ao _dicionario_, basta especificar a chave e atribuir o valor como uma variável qualquer.
+
+```flor
+boletim_escolar = { "Ana": 10, "Mauricio": 9, "Alice": 9.5 }
+nota_da_alice = boletim_escolar["Alice"]         // 9.5
+nota_do_mauricio = boletim_escolar["Mauricio"]   // 9
+boletim_escolar["João"] = 7                      // { "Ana": 10, "Mauricio": 9, "Alice": 9.5, "João": 7 }
+boletim_escolar["João"] = 8                      // { "Ana": 10, "Mauricio": 9, "Alice": 9.5, "João": 8 }
+nota_da_sandra = boletim_escolar["Sandra"]       // Erro: Atributo não definido
+```
+
+Observe acima que utilizando a chave é possível recuperar o valor no _dicionario_, assim como adicionar novos dados passando um novo valor associado a uma nova chave, caso a chave já exista, o valor é substituído. Caso o programador tente acessar um dado com uma chave não existente no dicionário o programa lançará um erro. É possível verificar se uma chave existe no dicionário através do método `possui`:
+
+```flor
+boletim_escolar = { "Ana": 10, "Mauricio": 9, "Alice": 9.5, "João": 8 }
+boletim_escolar.possui("Sandra")  // falso
+boletim_escolar.possui("Ana")     // verdadeiro
+```

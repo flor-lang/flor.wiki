@@ -3,7 +3,7 @@ Um aspecto essencial de um programa é a tomada de decisão, a escolha de realiz
 ### Instruções Condicionais
 A linguagem Flor implementa duas instruções condicionais para execução de operações baseada em uma condição, são elas o `se_entao_senao` e a `expressão condicional`.
 
-#### Se Então Senão - `se_entao_senao`
+#### se_entao_senao
 
 ```flor
 // Se então senao
@@ -82,3 +82,42 @@ Observe acima que utilizando a `expressão condicional` torna-se mais simples at
 > 
 > escrever(se nota < 7 entao "reprovado")  // Ex.: nulo
 > ```
+
+### Estruturas de repetição (Laços)
+
+A linguagem Flor também implementa algumas estruturas de repetição, conhecidas como laços. Com os laços é possível repetir a execução de determinado bloco de código múltiplas vezes enquanto uma determinada condição é avaliada como verdadeira. As instruções de laço disponíveis em Flor são o `enquanto`, `faca_enquanto` e o `para_cada`
+
+#### enquanto
+
+O laço `enquanto` é muito simples, ele executa determinado bloco de código sempre que a condição dele seja avaliada como verdadeira. Uma vez testada a condição escrita após a palavra-chave `enquanto`, caso essa condição seja satisfeita, o bloco de código é executado e após finalizada sua execução, a instrução `enquanto` volta a avaliar sua condição, e caso permaneça verdadeira o bloco de código é executado novamente e esse fluxo se repetirá até que a condição do `enquanto` seja avaliada como falsa. Uma vez avaliada a condição com falsa, o bloco de não é executado e programa segue seu fluxo.
+
+```flor
+x = 0
+enquanto x < 10 faca
+  x = x + 1
+  escrever(x)
+fim
+// Ex.: 1 2 3 4 5 6 7 8 9 10 
+```
+
+Observe acima que o bloco de código delimitado pelas palavras-chave `faca` e `fim` é executado até a expressão codificada após a palavra-chave `enquanto` seja avaliada como falsa, escrevendo o valor da variável _x_, enquanto esta seja menor que 10.
+
+> OBS.: No caso acima, o valor a ser testado é incrementado a cada iteração dentro do bloco de código do `enquanto` para que o laço seja finalizado quando esse seja 10. Atenção ao adicionar expressões que possam ser sempre avaliadas como verdadeiras, pois seu programa pode ficar preso em um laço infinito.
+
+#### faca_enquanto
+
+O laço `faca_enquanto` funciona de maneira bem similar ao laço `enquanto`, porém diferente deste que testa sua condição no início do bloco, a condição no `faca_enquanto` só e testada no final da execução do bloco, o que provoca o fato que o bloco de código sempre é executado uma primeira vez.
+
+```flor
+x = 0
+faca
+  escrever(x)
+  x = x - 1
+enquanto x > 0
+fim
+// Ex.: 0
+```
+
+A sintaxe também é similar, com a diferença que a instrução começa com a palavra-chave `faca` seguida do bloco de código que tem seu fim delimitado com a palavra-chave `enquanto` seguido da condição seguido da palavra-chave `fim`
+
+#### para_cada

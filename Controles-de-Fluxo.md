@@ -121,3 +121,15 @@ fim
 A sintaxe também é similar, com a diferença que a instrução começa com a palavra-chave `faca` seguida do bloco de código que tem seu fim delimitado com a palavra-chave `enquanto` seguido da condição seguido da palavra-chave `fim`
 
 #### para_cada
+
+A instrução `para_cada` permite iterar em uma lista executando determinado bloco de código, ou seja, para cada elemento contido na lista, um bloco de código será executado com um argumento: o elemento que está sendo acessado naquele momento. Vejamos um exemplo:
+
+```flor
+frutas = ["maçã", "banana", "abacaxi"]
+para cada fruta de frutas faca
+  escrever(fruta)
+fim
+// Ex.: maçã banana abacaxi
+```
+
+Observe acima, o bloco de código é executado para cada elemento da lista _frutas_ e o elemento acessado na iteração é associado a variável da instrução _fruta_. Dessa forma, o bloco é executado várias vezes de acordo com o número de elementos da lista, e para cada execução, o valor acessado na iteração é atribuído a uma variável definida logo após as palavras-chave `para cada` que determinam o início da instrução e como em instruções apresentadas anteriormente, o bloco de código é delimitado pelas palavras-chave `faca` e `fim`.

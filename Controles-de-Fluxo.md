@@ -133,3 +133,18 @@ fim
 ```
 
 Observe acima, o bloco de código é executado para cada elemento da lista _frutas_ e o elemento acessado na iteração é associado a variável da instrução _fruta_. Dessa forma, o bloco é executado várias vezes de acordo com o número de elementos da lista, e para cada execução, o valor acessado na iteração é atribuído a uma variável definida logo após as palavras-chave `para cada` que determinam o início da instrução e como em instruções apresentadas anteriormente, o bloco de código é delimitado pelas palavras-chave `faca` e `fim`.
+
+Veja alguns outros exemplos:
+
+```flor
+boletim_escolar = { "Ana": 10, "Mauricio": 9 }
+para cada boletim de boletim_escolar.pares() faca
+  escrever(boletim)
+fim
+// Ex.: { "chave": "Ana", "valor": 10 } { "chave": "Mauricio", "valor": 9 }
+
+para cada i de Lista.serie(1, 10) faca
+  escrever(i)
+fim
+// Ex.: 1 2 3 4 5 6 7 8 9 10
+```

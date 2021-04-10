@@ -54,3 +54,24 @@ escrever(imc)  // Ex.: 19.531249999999996
 ```
 
 > `num` é uma função global para conversão de um valor em um `numero`. Mais desses recursos são abordados na seção [Biblioteca Padrão]()
+
+### Programação Funcional
+
+A linguagem Flor é [multiparadigma](https://pt.wikipedia.org/wiki/Linguagem_de_programa%C3%A7%C3%A3o_multiparadigma), isto significa que ela possui funcionalidades que permite que o programador aborde diferentes maneiras para estruturação e execução de seu programa. A maneira que funções são implementadas em Flor permite a aplicação de um paradigma muito utilizado desde o início da programação até os dias de hoje, o paradigma `funcional`. Como em Flor uma função representa um valor no código, é muito simples aplicar conceitos funcionais como funções de `primeira classe` e de `primeira ordem` que nos permitem passar funções como argumento para outras funções ou receber como resultado dessas.
+
+```flor
+lista = [1,2,3,4,5]
+escrever(lista.mapear((x) := 2*x)) // Ex.: [2,4,6,8,10]
+
+obter_multiplicacao = funcao (n)
+  retornar (x) := x*n
+fim
+
+dobrar = obter_multiplicacao(por: 2)
+triplicar = obter_multiplicacao(por: 3)
+
+escrever(dobrar(x: 5))    // Ex.: 10
+escrever(triplicar(x: 5)) // Ex.: 15
+```
+
+O código acima exemplifica como uma função pode ser passada como argumento ou retornada de outra função. No primeiro exemplo, uma função `em linha` é passada como argumento para função interna `mapear` da lista, esta aplica essa função para cada elemento da lista e retorna uma lista com os elementos alterados. No segundo exemplo, é definida a função `obter_multiplicacao` que retorna uma função que multiplica o argumento que essa recebe pelo parâmetro que a função retornada possui, logo é possível construir as funções `dobrar` e `triplicar` apenas passando os argumentos 2 e 3 respectivamente para a função `obter_multiplicacao`.

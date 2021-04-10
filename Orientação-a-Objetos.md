@@ -51,6 +51,8 @@ estudante = novo Estudante()
 escrever(estudante) // Ex.: Estudante :: { turma => "1-A" }
 ```
 
+> A declaração de uma `propriedade` não é obrigatória e pode ser omitida, porém não é recomendado omitir alguma `propriedade` que esteja sendo utilizada pois pode confundir o programador por achar que a `propriedade` oculta não exista.
+
 #### Construtor
 #### Métodos
 #### Modificadores de Acesso
